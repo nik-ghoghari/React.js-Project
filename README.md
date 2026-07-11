@@ -2,20 +2,25 @@ This is react.js project.
 
 ## Technologies Used:-
 <br>
-React.js
+-React.js
 <br>
-javascript
+-JavaScript
 <br>
-HTML
+-HTML
 <br>
-CSS
+-CSS
 
 ## Features:-
 <br>
-Responsive UI
+-Responsive UI
 <br>
-React Components
+-React Components
+
+## How to Run:-
+1. Clone the repository
+2. Run `npm i`
+3. Run `npm start`
 
 ## Author
 <br>
-Nikhil Ghoghari
+-Nikhil Ghoghari
